@@ -1,279 +1,216 @@
 {
   "version": 1,
-  "checked_at": "2026-12-03T14:54:09Z",
+  "checked_at": "2026-12-04T08:54:46Z",
   "source_url": "https://huggingface.co/models?sort=trending",
   "api_url": "https://huggingface.co/api/models?sort=trendingScore&direction=-1&limit=20",
   "source_scope": "Hugging Face Models · official web Trending order · Top 20; API fields retained independently",
   "note": "页面 # 严格使用官方 Models Trending 网页顺序；trendingScore、Likes、Downloads、task 与 library 来自官方 API。两个来源分别记录抓取时间，不拼成伪精确榜；榜位升降只比较本站连续保存的两次官方网页快照；平台指标只是热度/使用信号，不是能力成绩或本站实测。",
   "rank_source": "official_web_models_trending_order",
   "api_rank_source": "official_api_trendingScore_desc",
-  "api_fetched_at": "2026-12-03T14:54:09Z",
-  "web_fetched_at": "2026-12-03T14:54:09Z",
+  "api_fetched_at": "2026-12-04T08:54:46Z",
+  "web_fetched_at": "2026-12-04T08:54:46Z",
   "web_verification_method": "official_web_server_html",
   "web_order_matches_api": true,
   "web_order": [
+    "Qwen/Qwen4-35B-A3B",
     "Amazon-FMR/Ergo",
     "baidu/Unlimited-SVG",
     "thinkingmachines/Inkling-2-Mini",
+    "unsloth/Qwen4-35B-A3B-GGUF",
     "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
     "kandinskylab/Kandinsky-ImageSR-2.0",
-    "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
     "Lightricks/LTX-2.5",
-    "SulphurAI/Sulphur-3",
-    "unsloth/Inkling-2-Mini-GGUF",
-    "google/cellgemma-e4b",
     "ibm-granite/granite-docling-v2-2b",
+    "google/cellgemma-e4b",
+    "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+    "unsloth/Inkling-2-Mini-GGUF",
     "mistralai/Mistral-Multimodal-Embed-1B",
-    "inclusionAI/Ming-Image-0.2-Design",
+    "SulphurAI/Sulphur-3",
     "poseljacob/Inkling-2-Mini-tweet-v5",
     "Qwen/Qwen3.8-27B",
-    "nvidia/Nemotron-Labs-Image-30B-A3B",
-    "facebook/sam-3d-body-dinov3",
     "LumineResearch/Lumine2",
-    "alesha-pro/Looped-Qwen3.8-Flash-Next",
-    "sand-ai/MAGI-2-preview"
+    "inclusionAI/Ming-Image-0.2-Design",
+    "facebook/sam-3d-body-dinov3",
+    "alesha-pro/Looped-Qwen3.8-Flash-Next"
   ],
   "web_rank_changes": [
     {
-      "id": "Amazon-FMR/Ergo",
+      "id": "Qwen/Qwen4-35B-A3B",
       "rank": 1,
       "previous_rank": null,
       "rank_change": null,
-      "previous_fetched_at": "2026-11-15T05:54:42Z"
+      "previous_fetched_at": "2026-12-03T14:54:09Z"
+    },
+    {
+      "id": "Amazon-FMR/Ergo",
+      "rank": 2,
+      "previous_rank": 1,
+      "rank_change": -1,
+      "previous_fetched_at": "2026-12-03T14:54:09Z"
     },
     {
       "id": "baidu/Unlimited-SVG",
-      "rank": 2,
-      "previous_rank": null,
-      "rank_change": null,
-      "previous_fetched_at": "2026-11-15T05:54:42Z"
+      "rank": 3,
+      "previous_rank": 2,
+      "rank_change": -1,
+      "previous_fetched_at": "2026-12-03T14:54:09Z"
     },
     {
       "id": "thinkingmachines/Inkling-2-Mini",
-      "rank": 3,
-      "previous_rank": null,
-      "rank_change": null,
-      "previous_fetched_at": "2026-11-15T05:54:42Z"
-    },
-    {
-      "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
       "rank": 4,
-      "previous_rank": null,
-      "rank_change": null,
-      "previous_fetched_at": "2026-11-15T05:54:42Z"
+      "previous_rank": 3,
+      "rank_change": -1,
+      "previous_fetched_at": "2026-12-03T14:54:09Z"
     },
     {
-      "id": "kandinskylab/Kandinsky-ImageSR-2.0",
+      "id": "unsloth/Qwen4-35B-A3B-GGUF",
       "rank": 5,
       "previous_rank": null,
       "rank_change": null,
-      "previous_fetched_at": "2026-11-15T05:54:42Z"
+      "previous_fetched_at": "2026-12-03T14:54:09Z"
     },
     {
-      "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+      "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
       "rank": 6,
-      "previous_rank": null,
-      "rank_change": null,
-      "previous_fetched_at": "2026-11-15T05:54:42Z"
+      "previous_rank": 4,
+      "rank_change": -2,
+      "previous_fetched_at": "2026-12-03T14:54:09Z"
+    },
+    {
+      "id": "kandinskylab/Kandinsky-ImageSR-2.0",
+      "rank": 7,
+      "previous_rank": 5,
+      "rank_change": -2,
+      "previous_fetched_at": "2026-12-03T14:54:09Z"
     },
     {
       "id": "Lightricks/LTX-2.5",
-      "rank": 7,
-      "previous_rank": 4,
-      "rank_change": -3,
-      "previous_fetched_at": "2026-11-15T05:54:42Z"
-    },
-    {
-      "id": "SulphurAI/Sulphur-3",
       "rank": 8,
-      "previous_rank": null,
-      "rank_change": null,
-      "previous_fetched_at": "2026-11-15T05:54:42Z"
+      "previous_rank": 7,
+      "rank_change": -1,
+      "previous_fetched_at": "2026-12-03T14:54:09Z"
     },
     {
-      "id": "unsloth/Inkling-2-Mini-GGUF",
+      "id": "ibm-granite/granite-docling-v2-2b",
       "rank": 9,
-      "previous_rank": null,
-      "rank_change": null,
-      "previous_fetched_at": "2026-11-15T05:54:42Z"
+      "previous_rank": 11,
+      "rank_change": 2,
+      "previous_fetched_at": "2026-12-03T14:54:09Z"
     },
     {
       "id": "google/cellgemma-e4b",
       "rank": 10,
-      "previous_rank": null,
-      "rank_change": null,
-      "previous_fetched_at": "2026-11-15T05:54:42Z"
+      "previous_rank": 10,
+      "rank_change": 0,
+      "previous_fetched_at": "2026-12-03T14:54:09Z"
     },
     {
-      "id": "ibm-granite/granite-docling-v2-2b",
+      "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
       "rank": 11,
-      "previous_rank": null,
-      "rank_change": null,
-      "previous_fetched_at": "2026-11-15T05:54:42Z"
+      "previous_rank": 6,
+      "rank_change": -5,
+      "previous_fetched_at": "2026-12-03T14:54:09Z"
+    },
+    {
+      "id": "unsloth/Inkling-2-Mini-GGUF",
+      "rank": 12,
+      "previous_rank": 9,
+      "rank_change": -3,
+      "previous_fetched_at": "2026-12-03T14:54:09Z"
     },
     {
       "id": "mistralai/Mistral-Multimodal-Embed-1B",
-      "rank": 12,
-      "previous_rank": null,
-      "rank_change": null,
-      "previous_fetched_at": "2026-11-15T05:54:42Z"
+      "rank": 13,
+      "previous_rank": 12,
+      "rank_change": -1,
+      "previous_fetched_at": "2026-12-03T14:54:09Z"
     },
     {
-      "id": "inclusionAI/Ming-Image-0.2-Design",
-      "rank": 13,
-      "previous_rank": null,
-      "rank_change": null,
-      "previous_fetched_at": "2026-11-15T05:54:42Z"
+      "id": "SulphurAI/Sulphur-3",
+      "rank": 14,
+      "previous_rank": 8,
+      "rank_change": -6,
+      "previous_fetched_at": "2026-12-03T14:54:09Z"
     },
     {
       "id": "poseljacob/Inkling-2-Mini-tweet-v5",
-      "rank": 14,
-      "previous_rank": null,
-      "rank_change": null,
-      "previous_fetched_at": "2026-11-15T05:54:42Z"
+      "rank": 15,
+      "previous_rank": 14,
+      "rank_change": -1,
+      "previous_fetched_at": "2026-12-03T14:54:09Z"
     },
     {
       "id": "Qwen/Qwen3.8-27B",
-      "rank": 15,
-      "previous_rank": 3,
-      "rank_change": -12,
-      "previous_fetched_at": "2026-11-15T05:54:42Z"
-    },
-    {
-      "id": "nvidia/Nemotron-Labs-Image-30B-A3B",
       "rank": 16,
-      "previous_rank": null,
-      "rank_change": null,
-      "previous_fetched_at": "2026-11-15T05:54:42Z"
-    },
-    {
-      "id": "facebook/sam-3d-body-dinov3",
-      "rank": 17,
-      "previous_rank": null,
-      "rank_change": null,
-      "previous_fetched_at": "2026-11-15T05:54:42Z"
+      "previous_rank": 15,
+      "rank_change": -1,
+      "previous_fetched_at": "2026-12-03T14:54:09Z"
     },
     {
       "id": "LumineResearch/Lumine2",
+      "rank": 17,
+      "previous_rank": 18,
+      "rank_change": 1,
+      "previous_fetched_at": "2026-12-03T14:54:09Z"
+    },
+    {
+      "id": "inclusionAI/Ming-Image-0.2-Design",
       "rank": 18,
-      "previous_rank": null,
-      "rank_change": null,
-      "previous_fetched_at": "2026-11-15T05:54:42Z"
+      "previous_rank": 13,
+      "rank_change": -5,
+      "previous_fetched_at": "2026-12-03T14:54:09Z"
+    },
+    {
+      "id": "facebook/sam-3d-body-dinov3",
+      "rank": 19,
+      "previous_rank": 17,
+      "rank_change": -2,
+      "previous_fetched_at": "2026-12-03T14:54:09Z"
     },
     {
       "id": "alesha-pro/Looped-Qwen3.8-Flash-Next",
-      "rank": 19,
-      "previous_rank": null,
-      "rank_change": null,
-      "previous_fetched_at": "2026-11-15T05:54:42Z"
-    },
-    {
-      "id": "sand-ai/MAGI-2-preview",
       "rank": 20,
-      "previous_rank": null,
-      "rank_change": null,
-      "previous_fetched_at": "2026-11-15T05:54:42Z"
+      "previous_rank": 19,
+      "rank_change": -1,
+      "previous_fetched_at": "2026-12-03T14:54:09Z"
     }
   ],
   "web_outgoing": [
     {
-      "id": "xtools-at/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic",
-      "previous_rank": 1,
-      "previous_fetched_at": "2026-11-15T05:54:42Z"
-    },
-    {
-      "id": "MiniMaxAI/MiniMax-H3-Image",
-      "previous_rank": 2,
-      "previous_fetched_at": "2026-11-15T05:54:42Z"
-    },
-    {
-      "id": "DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF",
-      "previous_rank": 5,
-      "previous_fetched_at": "2026-11-15T05:54:42Z"
-    },
-    {
-      "id": "Comfy-Org/MiniMax-H3-Image",
-      "previous_rank": 6,
-      "previous_fetched_at": "2026-11-15T05:54:42Z"
-    },
-    {
-      "id": "speridlabs/idol",
-      "previous_rank": 7,
-      "previous_fetched_at": "2026-11-15T05:54:42Z"
-    },
-    {
-      "id": "NousResearch/Arete-27B",
-      "previous_rank": 8,
-      "previous_fetched_at": "2026-11-15T05:54:42Z"
-    },
-    {
-      "id": "moonshotai/Kimi-K3.1-Pro",
-      "previous_rank": 9,
-      "previous_fetched_at": "2026-11-15T05:54:42Z"
-    },
-    {
-      "id": "Zyphra/ZONOS3-Mini",
-      "previous_rank": 10,
-      "previous_fetched_at": "2026-11-15T05:54:42Z"
-    },
-    {
-      "id": "thinkingmachines/Inkling-2-Small",
-      "previous_rank": 11,
-      "previous_fetched_at": "2026-11-15T05:54:42Z"
-    },
-    {
-      "id": "unsloth/Qwen3.8-27B-GGUF",
-      "previous_rank": 12,
-      "previous_fetched_at": "2026-11-15T05:54:42Z"
-    },
-    {
-      "id": "black-forest-labs/flux-3-image-klein-comfy",
-      "previous_rank": 13,
-      "previous_fetched_at": "2026-11-15T05:54:42Z"
-    },
-    {
-      "id": "mradermacher/gemma-4-31B-it-ARA-heretic-GGUF",
-      "previous_rank": 14,
-      "previous_fetched_at": "2026-11-15T05:54:42Z"
-    },
-    {
-      "id": "Edge0/Edge0-145B-NVFP4",
-      "previous_rank": 15,
-      "previous_fetched_at": "2026-11-15T05:54:42Z"
-    },
-    {
-      "id": "higurashi-ai/Haru-4B",
+      "id": "nvidia/Nemotron-Labs-Image-30B-A3B",
       "previous_rank": 16,
-      "previous_fetched_at": "2026-11-15T05:54:42Z"
+      "previous_fetched_at": "2026-12-03T14:54:09Z"
     },
     {
-      "id": "facebook/sam3",
-      "previous_rank": 17,
-      "previous_fetched_at": "2026-11-15T05:54:42Z"
-    },
-    {
-      "id": "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
-      "previous_rank": 18,
-      "previous_fetched_at": "2026-11-15T05:54:42Z"
-    },
-    {
-      "id": "tencent/Qwen3.8-27B-DSpine-b16",
-      "previous_rank": 19,
-      "previous_fetched_at": "2026-11-15T05:54:42Z"
-    },
-    {
-      "id": "Cactus-Compute/mirage",
+      "id": "sand-ai/MAGI-2-preview",
       "previous_rank": 20,
-      "previous_fetched_at": "2026-11-15T05:54:42Z"
+      "previous_fetched_at": "2026-12-03T14:54:09Z"
     }
   ],
   "items": [
     {
       "rank": 1,
+      "id": "Qwen/Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "trending_score": 2199,
+      "likes": 2385,
+      "downloads": 12,
+      "task": "image-text-to-text",
+      "library": "transformers",
+      "created_at": "2026-12-03T02:45:46.000Z",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "qwen4_moe",
+        "image-text-to-text"
+      ]
+    },
+    {
+      "rank": 2,
       "id": "Amazon-FMR/Ergo",
       "url": "https://huggingface.co/Amazon-FMR/Ergo",
-      "trending_score": 1592,
-      "likes": 1856,
+      "trending_score": 1752,
+      "likes": 2093,
       "downloads": 10312,
       "task": "text-generation",
       "library": "transformers",
@@ -286,11 +223,11 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
       "id": "baidu/Unlimited-SVG",
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
-      "trending_score": 1269,
-      "likes": 1497,
+      "trending_score": 1405,
+      "likes": 1667,
       "downloads": 20060,
       "task": "image-text-to-text",
       "library": "transformers",
@@ -303,11 +240,11 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "thinkingmachines/Inkling-2-Mini",
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-      "trending_score": 874,
-      "likes": 3965,
+      "trending_score": 833,
+      "likes": 4073,
       "downloads": 300528,
       "task": "image-text-to-text",
       "library": "transformers",
@@ -320,11 +257,28 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
+      "id": "unsloth/Qwen4-35B-A3B-GGUF",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "trending_score": 654,
+      "likes": 677,
+      "downloads": 0,
+      "task": "image-text-to-text",
+      "library": "未标注",
+      "created_at": "2026-12-03T04:11:31.000Z",
+      "tags": [
+        "gguf",
+        "unsloth",
+        "qwen",
+        "qwen4_moe"
+      ]
+    },
+    {
+      "rank": 6,
       "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
       "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-      "trending_score": 573,
-      "likes": 1108,
+      "trending_score": 532,
+      "likes": 1185,
       "downloads": 962541,
       "task": "text-generation",
       "library": "llama.cpp",
@@ -337,11 +291,11 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 7,
       "id": "kandinskylab/Kandinsky-ImageSR-2.0",
       "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
-      "trending_score": 470,
-      "likes": 593,
+      "trending_score": 453,
+      "likes": 675,
       "downloads": 7870,
       "task": "image-to-image",
       "library": "diffusers",
@@ -354,28 +308,11 @@
       ]
     },
     {
-      "rank": 6,
-      "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-      "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-      "trending_score": 403,
-      "likes": 468,
-      "downloads": 261617,
-      "task": "text-generation",
-      "library": "gguf",
-      "created_at": "2026-11-26T13:01:01.000Z",
-      "tags": [
-        "gguf",
-        "gsq",
-        "rco",
-        "quantization"
-      ]
-    },
-    {
-      "rank": 7,
+      "rank": 8,
       "id": "Lightricks/LTX-2.5",
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
-      "trending_score": 361,
-      "likes": 13842,
+      "trending_score": 364,
+      "likes": 13968,
       "downloads": 3030400,
       "task": "image-to-video",
       "library": "diffusion-single-file",
@@ -388,45 +325,28 @@
       ]
     },
     {
-      "rank": 8,
-      "id": "SulphurAI/Sulphur-3",
-      "url": "https://huggingface.co/SulphurAI/Sulphur-3",
-      "trending_score": 322,
-      "likes": 1353,
-      "downloads": 1189108,
-      "task": "未标注",
-      "library": "minimax-h3",
-      "created_at": "2026-10-31T20:31:01.000Z",
-      "tags": [
-        "minimax-h3",
-        "base_model:MiniMaxAI/MiniMax-H3",
-        "base_model:finetune:MiniMaxAI/MiniMax-H3",
-        "license:other"
-      ]
-    },
-    {
       "rank": 9,
-      "id": "unsloth/Inkling-2-Mini-GGUF",
-      "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
-      "trending_score": 314,
-      "likes": 1719,
-      "downloads": 5151924,
+      "id": "ibm-granite/granite-docling-v2-2b",
+      "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+      "trending_score": 347,
+      "likes": 435,
+      "downloads": 6054,
       "task": "image-text-to-text",
-      "library": "未标注",
-      "created_at": "2026-11-20T13:09:48.000Z",
+      "library": "transformers",
+      "created_at": "2026-11-23T14:03:57.000Z",
       "tags": [
-        "gguf",
-        "conversational",
-        "image-text-to-text",
-        "moe"
+        "transformers",
+        "safetensors",
+        "granite_docling",
+        "image-text-to-text"
       ]
     },
     {
       "rank": 10,
       "id": "google/cellgemma-e4b",
       "url": "https://huggingface.co/google/cellgemma-e4b",
-      "trending_score": 302,
-      "likes": 373,
+      "trending_score": 334,
+      "likes": 444,
       "downloads": 6108,
       "task": "text-generation",
       "library": "transformers",
@@ -440,27 +360,44 @@
     },
     {
       "rank": 11,
-      "id": "ibm-granite/granite-docling-v2-2b",
-      "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
-      "trending_score": 302,
-      "likes": 358,
-      "downloads": 6054,
-      "task": "image-text-to-text",
-      "library": "transformers",
-      "created_at": "2026-11-23T14:03:57.000Z",
+      "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+      "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+      "trending_score": 296,
+      "likes": 522,
+      "downloads": 261617,
+      "task": "text-generation",
+      "library": "gguf",
+      "created_at": "2026-11-26T13:01:01.000Z",
       "tags": [
-        "transformers",
-        "safetensors",
-        "granite_docling",
-        "image-text-to-text"
+        "gguf",
+        "gsq",
+        "rco",
+        "quantization"
       ]
     },
     {
       "rank": 12,
+      "id": "unsloth/Inkling-2-Mini-GGUF",
+      "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+      "trending_score": 286,
+      "likes": 1775,
+      "downloads": 5151924,
+      "task": "image-text-to-text",
+      "library": "未标注",
+      "created_at": "2026-11-20T13:09:48.000Z",
+      "tags": [
+        "gguf",
+        "conversational",
+        "image-text-to-text",
+        "moe"
+      ]
+    },
+    {
+      "rank": 13,
       "id": "mistralai/Mistral-Multimodal-Embed-1B",
       "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
-      "trending_score": 262,
-      "likes": 302,
+      "trending_score": 279,
+      "likes": 358,
       "downloads": 5017,
       "task": "feature-extraction",
       "library": "transformers",
@@ -473,28 +410,28 @@
       ]
     },
     {
-      "rank": 13,
-      "id": "inclusionAI/Ming-Image-0.2-Design",
-      "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",
-      "trending_score": 250,
-      "likes": 326,
-      "downloads": 2443,
-      "task": "text-to-image",
-      "library": "custom",
-      "created_at": "2026-11-25T04:02:44.000Z",
+      "rank": 14,
+      "id": "SulphurAI/Sulphur-3",
+      "url": "https://huggingface.co/SulphurAI/Sulphur-3",
+      "trending_score": 263,
+      "likes": 1396,
+      "downloads": 1189108,
+      "task": "未标注",
+      "library": "minimax-h3",
+      "created_at": "2026-10-31T20:31:01.000Z",
       "tags": [
-        "custom",
-        "diffusers",
-        "safetensors",
-        "bailingmm_moe_v2_lite"
+        "minimax-h3",
+        "base_model:MiniMaxAI/MiniMax-H3",
+        "base_model:finetune:MiniMaxAI/MiniMax-H3",
+        "license:other"
       ]
     },
     {
-      "rank": 14,
+      "rank": 15,
       "id": "poseljacob/Inkling-2-Mini-tweet-v5",
       "url": "https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5",
-      "trending_score": 241,
-      "likes": 289,
+      "trending_score": 258,
+      "likes": 335,
       "downloads": 0,
       "task": "未标注",
       "library": "未标注",
@@ -507,11 +444,11 @@
       ]
     },
     {
-      "rank": 15,
+      "rank": 16,
       "id": "Qwen/Qwen3.8-27B",
       "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
-      "trending_score": 240,
-      "likes": 20844,
+      "trending_score": 251,
+      "likes": 20924,
       "downloads": 4634656,
       "task": "image-text-to-text",
       "library": "transformers",
@@ -524,45 +461,11 @@
       ]
     },
     {
-      "rank": 16,
-      "id": "nvidia/Nemotron-Labs-Image-30B-A3B",
-      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
-      "trending_score": 205,
-      "likes": 471,
-      "downloads": 3877,
-      "task": "text-to-image",
-      "library": "transformers",
-      "created_at": "2026-09-24T21:13:25.000Z",
-      "tags": [
-        "transformers",
-        "safetensors",
-        "nemotron_h",
-        "text-generation"
-      ]
-    },
-    {
       "rank": 17,
-      "id": "facebook/sam-3d-body-dinov3",
-      "url": "https://huggingface.co/facebook/sam-3d-body-dinov3",
-      "trending_score": 201,
-      "likes": 2230,
-      "downloads": 25805,
-      "task": "未标注",
-      "library": "sam-3d-body",
-      "created_at": "2025-11-17T18:44:24.000Z",
-      "tags": [
-        "sam-3d-body",
-        "sam-3d",
-        "3d-human-mesh-recovery",
-        "human-pose-estimation"
-      ]
-    },
-    {
-      "rank": 18,
       "id": "LumineResearch/Lumine2",
       "url": "https://huggingface.co/LumineResearch/Lumine2",
-      "trending_score": 186,
-      "likes": 236,
+      "trending_score": 228,
+      "likes": 310,
       "downloads": 1208,
       "task": "image-text-to-text",
       "library": "未标注",
@@ -575,11 +478,45 @@
       ]
     },
     {
+      "rank": 18,
+      "id": "inclusionAI/Ming-Image-0.2-Design",
+      "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",
+      "trending_score": 208,
+      "likes": 376,
+      "downloads": 2443,
+      "task": "text-to-image",
+      "library": "custom",
+      "created_at": "2026-11-25T04:02:44.000Z",
+      "tags": [
+        "custom",
+        "diffusers",
+        "safetensors",
+        "bailingmm_moe_v2_lite"
+      ]
+    },
+    {
       "rank": 19,
+      "id": "facebook/sam-3d-body-dinov3",
+      "url": "https://huggingface.co/facebook/sam-3d-body-dinov3",
+      "trending_score": 203,
+      "likes": 2307,
+      "downloads": 25805,
+      "task": "未标注",
+      "library": "sam-3d-body",
+      "created_at": "2025-11-17T18:44:24.000Z",
+      "tags": [
+        "sam-3d-body",
+        "sam-3d",
+        "3d-human-mesh-recovery",
+        "human-pose-estimation"
+      ]
+    },
+    {
+      "rank": 20,
       "id": "alesha-pro/Looped-Qwen3.8-Flash-Next",
       "url": "https://huggingface.co/alesha-pro/Looped-Qwen3.8-Flash-Next",
-      "trending_score": 176,
-      "likes": 207,
+      "trending_score": 199,
+      "likes": 263,
       "downloads": 0,
       "task": "未标注",
       "library": "未标注",
@@ -590,28 +527,11 @@
         "cuda",
         "gguf"
       ]
-    },
-    {
-      "rank": 20,
-      "id": "sand-ai/MAGI-2-preview",
-      "url": "https://huggingface.co/sand-ai/MAGI-2-preview",
-      "trending_score": 171,
-      "likes": 440,
-      "downloads": 0,
-      "task": "image-text-to-video",
-      "library": "未标注",
-      "created_at": "2026-08-03T12:34:20.000Z",
-      "tags": [
-        "safetensors",
-        "text-to-video",
-        "image-to-video",
-        "image-text-to-video"
-      ]
     }
   ],
   "sync": {
     "status": "success",
-    "last_checked_at": "2026-12-03T14:54:09Z",
+    "last_checked_at": "2026-12-04T08:54:46Z",
     "web_status": "success",
     "api_status": "success"
   }
