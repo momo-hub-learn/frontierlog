@@ -10399,11 +10399,11 @@
   },
   "activity_radar": {
     "version": 1,
-    "checked_at": "2026-12-17T23:52:56Z",
+    "checked_at": "2026-12-18T05:54:59Z",
     "sync": {
       "mode": "public_rss",
       "interval_minutes": 120,
-      "last_success": "2026-12-17T23:52:56Z",
+      "last_success": "2026-12-18T05:54:59Z",
       "note": "有公开 RSS 的播客/访谈源按 2 小时检查；其余官方技术博客、发布会与暂无 RSS 的中文节目按一手页面核验。媒体观点只作为信号，不自动改写成产品已发布事实。"
     },
     "sources": [
@@ -10829,6 +10829,18 @@
     ],
     "media_items": [
       {
+        "id": "latent-space-c1f1acab4e90",
+        "source_id": "latent-space",
+        "published": "2026-12-18",
+        "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
+        "summary": "December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7.",
+        "url": "https://latent.space/p/ainews-claude-conjectures/",
+        "tags": [
+          "Models"
+        ],
+        "origin": "rss"
+      },
+      {
         "id": "latent-space-e07d1d39c016",
         "source_id": "latent-space",
         "published": "2026-12-17",
@@ -11024,16 +11036,6 @@
         "title": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
         "summary": "“Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti One batch can yield five million identical tablets. With a personalized cell therapy, the whole batch is for one patient. How do you get the economics of mass production when t...",
         "url": "https://latent.space/p/multiply/",
-        "tags": [],
-        "origin": "rss"
-      },
-      {
-        "id": "latent-space-59dee47be725",
-        "source_id": "latent-space",
-        "published": "2026-12-06",
-        "title": "The Case for AI Systems Engineering",
-        "summary": "A systems thinking approach to AI Engineering",
-        "url": "https://latent.space/p/aisys/",
         "tags": [],
         "origin": "rss"
       },
@@ -17043,10 +17045,440 @@
   },
   "frontier_candidates": {
     "version": 1,
-    "checked": "2026-12-17",
+    "checked": "2026-12-18",
     "source": "arXiv Atom API",
     "note": "未审查的论文元数据队列。收录由编辑复核决定；队列位置与候选数量不代表世界模型能力或实测结果。",
     "items": [
+      {
+        "arxiv_id": "2612.29444",
+        "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+        "date": "2026-12-17",
+        "authors": [
+          "Umair Nawaz",
+          "Ufaq Khan",
+          "Abdelrahman M. Shaker",
+          "Muhammad Haris Khan",
+          "Salman Khan",
+          "Fahad Shahbaz Khan"
+        ],
+        "url": "https://arxiv.org/abs/2612.29444",
+        "first_seen_on": "2026-12-18",
+        "status": "pending",
+        "discovery_source": "arXiv Atom API",
+        "source_issue": "https://github.com/momo-hub-learn/frontierlog/issues/35"
+      },
+      {
+        "arxiv_id": "2612.29441",
+        "title": "MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning",
+        "date": "2026-12-17",
+        "authors": [
+          "Yiwei Lyu",
+          "Stefano Ambrogio",
+          "Ziyun Li",
+          "Anxhelo Diko",
+          "Honglak Lee",
+          "Todd C. Hollon",
+          "Chiao Liu",
+          "Barbara De Salvo"
+        ],
+        "url": "https://arxiv.org/abs/2612.29441",
+        "first_seen_on": "2026-12-18",
+        "status": "pending",
+        "discovery_source": "arXiv Atom API",
+        "source_issue": "https://github.com/momo-hub-learn/frontierlog/issues/35"
+      },
+      {
+        "arxiv_id": "2612.29367",
+        "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
+        "date": "2026-12-17",
+        "authors": [
+          "Shuhong Zheng",
+          "Sushant Veer",
+          "Thomas Tian",
+          "Han Qi",
+          "Yulong Cao",
+          "Chaowei Xiao",
+          "Yan Wang",
+          "Igor Gilitschenski"
+        ],
+        "url": "https://arxiv.org/abs/2612.29367",
+        "first_seen_on": "2026-12-18",
+        "status": "pending",
+        "discovery_source": "arXiv Atom API",
+        "source_issue": "https://github.com/momo-hub-learn/frontierlog/issues/35"
+      },
+      {
+        "arxiv_id": "2612.29267",
+        "title": "MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Models",
+        "date": "2026-12-17",
+        "authors": [
+          "Chuye Hong",
+          "Qiayuan Liao",
+          "Koushil Sreenath"
+        ],
+        "url": "https://arxiv.org/abs/2612.29267",
+        "first_seen_on": "2026-12-18",
+        "status": "pending",
+        "discovery_source": "arXiv Atom API",
+        "source_issue": "https://github.com/momo-hub-learn/frontierlog/issues/35"
+      },
+      {
+        "arxiv_id": "2612.29261",
+        "title": "Imitative Autonomous Play for Robotic World Model Data Collection",
+        "date": "2026-12-17",
+        "authors": [
+          "Albert J. Zhai",
+          "Huang Huang",
+          "Yide Shentu",
+          "Philipp Wu"
+        ],
+        "url": "https://arxiv.org/abs/2612.29261",
+        "first_seen_on": "2026-12-18",
+        "status": "pending",
+        "discovery_source": "arXiv Atom API",
+        "source_issue": "https://github.com/momo-hub-learn/frontierlog/issues/35"
+      },
+      {
+        "arxiv_id": "2612.28983",
+        "title": "Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction",
+        "date": "2026-12-17",
+        "authors": [
+          "Shilong Zou",
+          "Qinghua Xing",
+          "Guoze Sun",
+          "Shilin Zhang",
+          "Zeyuan Ding",
+          "Yi Zhang",
+          "Yuhang Huang",
+          "Lingfeng Tan"
+        ],
+        "url": "https://arxiv.org/abs/2612.28983",
+        "first_seen_on": "2026-12-18",
+        "status": "pending",
+        "discovery_source": "arXiv Atom API",
+        "source_issue": "https://github.com/momo-hub-learn/frontierlog/issues/35"
+      },
+      {
+        "arxiv_id": "2612.28941",
+        "title": "LotusTea-Bench: Benchmarking Interaction-Induced State Memory in Video World Models",
+        "date": "2026-12-17",
+        "authors": [
+          "Meihao Fan",
+          "Yuanlong Larry Di",
+          "Hongyang Cheng",
+          "Sicheng Hu",
+          "Weimin Ouyang",
+          "YuTong Chen",
+          "Hao Jiang",
+          "Gyeryung Oh"
+        ],
+        "url": "https://arxiv.org/abs/2612.28941",
+        "first_seen_on": "2026-12-18",
+        "status": "pending",
+        "discovery_source": "arXiv Atom API",
+        "source_issue": "https://github.com/momo-hub-learn/frontierlog/issues/35"
+      },
+      {
+        "arxiv_id": "2612.28897",
+        "title": "UX-JEPA: Dense Features and World Modeling for Variable-Rate User Web Sessions",
+        "date": "2026-12-17",
+        "authors": [
+          "Nicholas Waltz",
+          "Robbie Coomber",
+          "Marcus Hof",
+          "Alex Lebedev"
+        ],
+        "url": "https://arxiv.org/abs/2612.28897",
+        "first_seen_on": "2026-12-18",
+        "status": "pending",
+        "discovery_source": "arXiv Atom API",
+        "source_issue": "https://github.com/momo-hub-learn/frontierlog/issues/35"
+      },
+      {
+        "arxiv_id": "2612.28870",
+        "title": "PhyState: From RGB to Physics-Grounded 4D Latent World Models",
+        "date": "2026-12-17",
+        "authors": [
+          "Yuqun Wu",
+          "Vikram Voleti",
+          "Mallikarjun Byrasandra Ramalinga Reddy",
+          "Henry Che",
+          "Wei Cao",
+          "Derek Hoiem",
+          "Shenlong Wang",
+          "Shimon Vainer"
+        ],
+        "url": "https://arxiv.org/abs/2612.28870",
+        "first_seen_on": "2026-12-18",
+        "status": "pending",
+        "discovery_source": "arXiv Atom API",
+        "source_issue": "https://github.com/momo-hub-learn/frontierlog/issues/35"
+      },
+      {
+        "arxiv_id": "2612.28750",
+        "title": "When Do Pathwise Policy Gradients Beat REINFORCE? Smoothing and Support in World Models and Simulators",
+        "date": "2026-12-17",
+        "authors": [
+          "Jie Zhang"
+        ],
+        "url": "https://arxiv.org/abs/2612.28750",
+        "first_seen_on": "2026-12-18",
+        "status": "pending",
+        "discovery_source": "arXiv Atom API",
+        "source_issue": "https://github.com/momo-hub-learn/frontierlog/issues/35"
+      },
+      {
+        "arxiv_id": "2612.28590",
+        "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
+        "date": "2026-12-17",
+        "authors": [
+          "Runjia Qian",
+          "Yunhan Zhou",
+          "Fan Wu",
+          "Jiaxing Li",
+          "Fan Xie",
+          "Zile Wang",
+          "Guanjie Chen",
+          "Kai Zou"
+        ],
+        "url": "https://arxiv.org/abs/2612.28590",
+        "first_seen_on": "2026-12-18",
+        "status": "pending",
+        "discovery_source": "arXiv Atom API",
+        "source_issue": "https://github.com/momo-hub-learn/frontierlog/issues/35"
+      },
+      {
+        "arxiv_id": "2612.28582",
+        "title": "Decoupled Latent Dynamics for Reconstruction-Free World Models",
+        "date": "2026-12-17",
+        "authors": [
+          "Jiahua Ma",
+          "Qibin Hu",
+          "Yiran Qin",
+          "Xuyang Li",
+          "Wangxin Liu",
+          "Yulan Guo",
+          "Ruimao Zhang"
+        ],
+        "url": "https://arxiv.org/abs/2612.28582",
+        "first_seen_on": "2026-12-18",
+        "status": "pending",
+        "discovery_source": "arXiv Atom API",
+        "source_issue": "https://github.com/momo-hub-learn/frontierlog/issues/35"
+      },
+      {
+        "arxiv_id": "2612.28528",
+        "title": "A$^2$-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models",
+        "date": "2026-12-17",
+        "authors": [
+          "Jin Li",
+          "Yijun Shen",
+          "Mingxi Huang",
+          "Boyao Yang",
+          "Jingheng Ma",
+          "Zhiwei Yu",
+          "Sen Cui",
+          "Changshui Zhang"
+        ],
+        "url": "https://arxiv.org/abs/2612.28528",
+        "first_seen_on": "2026-12-18",
+        "status": "pending",
+        "discovery_source": "arXiv Atom API",
+        "source_issue": "https://github.com/momo-hub-learn/frontierlog/issues/35"
+      },
+      {
+        "arxiv_id": "2612.28519",
+        "title": "CoWM: Budget-Adaptive Latent Planning with Action-Coherent World Model",
+        "date": "2026-12-17",
+        "authors": [
+          "Xin Wen",
+          "Jiahua Ma",
+          "Wangxin Liu",
+          "Ruimao Zhang"
+        ],
+        "url": "https://arxiv.org/abs/2612.28519",
+        "first_seen_on": "2026-12-18",
+        "status": "pending",
+        "discovery_source": "arXiv Atom API",
+        "source_issue": "https://github.com/momo-hub-learn/frontierlog/issues/35"
+      },
+      {
+        "arxiv_id": "2612.28335",
+        "title": "Control-Aware Tokenization for Video World Models of Physical Interaction",
+        "date": "2026-12-17",
+        "authors": [
+          "Haotian Xue",
+          "Lama Moukheiber",
+          "Yongxin Chen"
+        ],
+        "url": "https://arxiv.org/abs/2612.28335",
+        "first_seen_on": "2026-12-18",
+        "status": "pending",
+        "discovery_source": "arXiv Atom API",
+        "source_issue": "https://github.com/momo-hub-learn/frontierlog/issues/35"
+      },
+      {
+        "arxiv_id": "2612.28314",
+        "title": "Nambu World Model with Volume Preservation",
+        "date": "2026-12-17",
+        "authors": [
+          "Zhouyang Yu",
+          "Xiangteng Zhang",
+          "Haimingyue Zhang",
+          "Yang Guan",
+          "Shengbo Eben Li"
+        ],
+        "url": "https://arxiv.org/abs/2612.28314",
+        "first_seen_on": "2026-12-18",
+        "status": "pending",
+        "discovery_source": "arXiv Atom API",
+        "source_issue": "https://github.com/momo-hub-learn/frontierlog/issues/35"
+      },
+      {
+        "arxiv_id": "2612.28310",
+        "title": "PianoDream: Sample-Efficient Dexterous Piano Playing through Differentiable World Models",
+        "date": "2026-12-17",
+        "authors": [
+          "Shengyuan Wang",
+          "Chunjia Zhu",
+          "Fengli Xu",
+          "Wei Wu",
+          "Chen Gao",
+          "Yong Li"
+        ],
+        "url": "https://arxiv.org/abs/2612.28310",
+        "first_seen_on": "2026-12-18",
+        "status": "pending",
+        "discovery_source": "arXiv Atom API",
+        "source_issue": "https://github.com/momo-hub-learn/frontierlog/issues/35"
+      },
+      {
+        "arxiv_id": "2612.28018",
+        "title": "COMET: Compositional Memory for Temporally Consistent World Models",
+        "date": "2026-12-17",
+        "authors": [
+          "Jing Gao",
+          "Wei Wang",
+          "Xuecheng Nie",
+          "Luoqi Liu"
+        ],
+        "url": "https://arxiv.org/abs/2612.28018",
+        "first_seen_on": "2026-12-18",
+        "status": "pending",
+        "discovery_source": "arXiv Atom API",
+        "source_issue": "https://github.com/momo-hub-learn/frontierlog/issues/35"
+      },
+      {
+        "arxiv_id": "2612.27954",
+        "title": "Multiple Shooting for Gradient-Based Planning with World Models",
+        "date": "2026-12-17",
+        "authors": [
+          "Oumayma Bounou",
+          "Yann LeCun"
+        ],
+        "url": "https://arxiv.org/abs/2612.27954",
+        "first_seen_on": "2026-12-18",
+        "status": "pending",
+        "discovery_source": "arXiv Atom API",
+        "source_issue": "https://github.com/momo-hub-learn/frontierlog/issues/35"
+      },
+      {
+        "arxiv_id": "2612.27897",
+        "title": "SuperDose: Sample-Efficient Treatment Learning Inside a Neural World Model for Mechanistic Physiological Models",
+        "date": "2026-12-17",
+        "authors": [
+          "Bing Hu",
+          "Helen Chen",
+          "Anita T. Layton"
+        ],
+        "url": "https://arxiv.org/abs/2612.27897",
+        "first_seen_on": "2026-12-18",
+        "status": "pending",
+        "discovery_source": "arXiv Atom API",
+        "source_issue": "https://github.com/momo-hub-learn/frontierlog/issues/35"
+      },
+      {
+        "arxiv_id": "2612.27870",
+        "title": "Inside the Maze: Explicit Planning Costs for Navigation Latent World Models",
+        "date": "2026-12-17",
+        "authors": [
+          "Liuyang Bai",
+          "Xinhao Liu",
+          "Jing Zhang",
+          "Chen Feng"
+        ],
+        "url": "https://arxiv.org/abs/2612.27870",
+        "first_seen_on": "2026-12-18",
+        "status": "pending",
+        "discovery_source": "arXiv Atom API",
+        "source_issue": "https://github.com/momo-hub-learn/frontierlog/issues/35"
+      },
+      {
+        "arxiv_id": "2612.27869",
+        "title": "Pose-JEPA: Learning Pose-Grounded Representation for Latent World Models",
+        "date": "2026-12-17",
+        "authors": [
+          "Kenta Ito",
+          "Hideo Saito",
+          "Masashi Hatano"
+        ],
+        "url": "https://arxiv.org/abs/2612.27869",
+        "first_seen_on": "2026-12-18",
+        "status": "pending",
+        "discovery_source": "arXiv Atom API",
+        "source_issue": "https://github.com/momo-hub-learn/frontierlog/issues/35"
+      },
+      {
+        "arxiv_id": "2612.27831",
+        "title": "JEPA-SIM: Render-Free Closed-Loop Driving Simulation",
+        "date": "2026-12-17",
+        "authors": [
+          "Linqi Yang",
+          "Shengyi Chen",
+          "Mantang Guo",
+          "Xiaozhi Chen"
+        ],
+        "url": "https://arxiv.org/abs/2612.27831",
+        "first_seen_on": "2026-12-18",
+        "status": "pending",
+        "discovery_source": "arXiv Atom API",
+        "source_issue": "https://github.com/momo-hub-learn/frontierlog/issues/35"
+      },
+      {
+        "arxiv_id": "2612.27313",
+        "title": "Miro: Predicted Covariates as an Internal Reference for Forecast Revision in Time Series World Models",
+        "date": "2026-12-16",
+        "authors": [
+          "Yangyou Liu",
+          "Yutong Xia",
+          "Yuankai Wu"
+        ],
+        "url": "https://arxiv.org/abs/2612.27313",
+        "first_seen_on": "2026-12-18",
+        "status": "pending",
+        "discovery_source": "arXiv Atom API",
+        "source_issue": "https://github.com/momo-hub-learn/frontierlog/issues/35"
+      },
+      {
+        "arxiv_id": "2612.27264",
+        "title": "MoWorld-1.5: A Reconstruction-Native World Model for Navigable 3D Worlds",
+        "date": "2026-12-16",
+        "authors": [
+          "Qi Zhu",
+          "Deyi Ji",
+          "Hanjie Xu",
+          "Jun Liao",
+          "Lingyu Lu",
+          "Haowei Wang",
+          "Siqi Li",
+          "Pei Liu"
+        ],
+        "url": "https://arxiv.org/abs/2612.27264",
+        "first_seen_on": "2026-12-18",
+        "status": "pending",
+        "discovery_source": "arXiv Atom API",
+        "source_issue": "https://github.com/momo-hub-learn/frontierlog/issues/35"
+      },
       {
         "arxiv_id": "2612.27022",
         "title": "HandLoop: A Vision-in-the-Loop Trajectory World Model for 3D Hand Motion Reconstruction",
