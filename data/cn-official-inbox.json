@@ -3,44 +3,104 @@
   "note": "No-WeChat-scraping evidence queue. Only official-site links and explicitly shared WeChat URLs; never publish as approved facts.",
   "sources": {
     "bytedance-seed/seed-research": {
-      "last_attempt_at": "2026-12-11T17:55:10Z",
-      "last_success_at": "2026-12-11T17:55:10Z",
+      "last_attempt_at": "2026-12-19T11:46:24Z",
+      "last_success_at": "2026-12-19T11:46:24Z",
       "last_error": null,
       "status": "success"
     },
     "tencent-hunyuan/hunyuan-home": {
-      "last_attempt_at": "2026-12-11T17:55:10Z",
+      "last_attempt_at": "2026-12-19T11:46:24Z",
       "status": "failed",
       "last_error": "ValueError: No readable same-publisher article links; cannot claim fresh check"
     },
     "deepseek/deepseek-news": {
-      "last_attempt_at": "2026-12-11T17:55:10Z",
-      "last_success_at": "2026-12-11T17:55:10Z",
+      "last_attempt_at": "2026-12-19T11:46:24Z",
+      "last_success_at": "2026-12-19T11:46:24Z",
       "last_error": null,
       "status": "success"
     },
     "deepseek/deepseek-changelog": {
-      "last_attempt_at": "2026-12-11T17:55:10Z",
-      "last_hash": "f3c58595939acba7905b901f5228472482e737bbb9c421f9c03d7b9437e9ab4b",
-      "last_success_at": "2026-12-11T17:55:10Z",
+      "last_attempt_at": "2026-12-19T11:46:24Z",
+      "last_hash": "6ac80014d1c1ea7973604142ded56daf1477533585623534a352134f489edcdd",
+      "last_success_at": "2026-12-19T11:46:24Z",
       "last_error": null,
       "status": "success",
-      "changed_unreviewed_at": "2026-12-03T14:54:19Z"
+      "changed_unreviewed_at": "2026-12-19T11:46:24Z"
     },
     "kimi/kimi-developer-docs": {
-      "last_attempt_at": "2026-12-11T17:55:10Z",
-      "last_success_at": "2026-12-11T17:55:10Z",
+      "last_attempt_at": "2026-12-19T11:46:24Z",
+      "last_success_at": "2026-12-19T11:46:24Z",
       "last_error": null,
       "status": "success"
     },
     "tencent-hunyuan/tencent-adp-blog": {
-      "last_attempt_at": "2026-12-11T17:55:10Z",
-      "last_success_at": "2026-12-11T17:55:10Z",
+      "last_attempt_at": "2026-12-19T11:46:24Z",
+      "last_success_at": "2026-12-19T11:46:24Z",
       "last_error": null,
       "status": "success"
     }
   },
   "items": [
+    {
+      "id": "f422909dc9f31315673375f0",
+      "publisher_id": "tencent-hunyuan",
+      "publisher": "腾讯混元",
+      "title": "产品介绍 GPT-6.3 Astra 王炸升级！能看视频、听声音、连续干活，网友：GPT-7 提前来了？ GPT-6.3 Astra 强化原生音视频理解、持续模式与长任务执行能力。本文结合独立评测和官方案例，观察 2027 年大模型在成本、Agent 与可靠性上的竞争变化。 Tencent Cloud ADP 2026年12月15日",
+      "source_url": "https://adp.tencent.com/zh/blog/gpt-6-3-astra-multimodal-long-tasks-2027",
+      "source_type": "official_company_site",
+      "published_at": null,
+      "first_seen_at": "2026-12-19T11:46:24Z",
+      "review_status": "unreviewed",
+      "evidence_level": "first_party_site_link"
+    },
+    {
+      "id": "f3563b1085a4b710f7c066b7",
+      "publisher_id": "bytedance-seed",
+      "publisher": "字节跳动 Seed",
+      "title": "了解更多 细节更清晰，生成更可控｜Seed3D 3.0 正式发布 精度可选、视角可控、部件可修，深入真实生产场景 2026.12.14 了解更多",
+      "source_url": "https://seed.bytedance.com/zh/blog/细节更清晰-生成更可控-seed3d-3-0-正式发布",
+      "source_type": "official_company_site",
+      "published_at": null,
+      "first_seen_at": "2026-12-19T11:46:24Z",
+      "review_status": "unreviewed",
+      "evidence_level": "first_party_site_link"
+    },
+    {
+      "id": "db27040330e48ea5e9f7d2aa",
+      "publisher_id": "bytedance-seed",
+      "publisher": "字节跳动 Seed",
+      "title": "生成更真实，百轮编辑更稳定｜Seedream 5.5 发布 非编辑区域像素级保持，真实感与小字渲染显著提升 2026.11.09 2026.11.09 了解更多",
+      "source_url": "https://seed.bytedance.com/zh/blog/生成更真实-百轮编辑更稳定-seedream-5-5-发布",
+      "source_type": "official_company_site",
+      "published_at": null,
+      "first_seen_at": "2026-12-19T11:46:24Z",
+      "review_status": "unreviewed",
+      "evidence_level": "first_party_site_link"
+    },
+    {
+      "id": "4da0457121e5457b7c11649a",
+      "publisher_id": "bytedance-seed",
+      "publisher": "字节跳动 Seed",
+      "title": "从音频创作走向专业生产｜Seed Audio 1.5 正式发布 突破全模态参考、音频分轨能力，单次最长生成 6 分钟 2026.11.30 2026.11.30 了解更多",
+      "source_url": "https://seed.bytedance.com/zh/blog/从音频创作走向专业生产-seed-audio-1-5-正式发布",
+      "source_type": "official_company_site",
+      "published_at": null,
+      "first_seen_at": "2026-12-19T11:46:24Z",
+      "review_status": "unreviewed",
+      "evidence_level": "first_party_site_link"
+    },
+    {
+      "id": "2af53998b0ed594755a7ec38",
+      "publisher_id": "bytedance-seed",
+      "publisher": "字节跳动 Seed",
+      "title": "SeedRealtime 音视频全双工大模型发布走向全模态自然交互 作为原生音视频全双工大模型，联合理解声音、画面与时序信息，带来边看、边听、边说的自然交互体验 2026.08.05 2026.08.05 了解更多",
+      "source_url": "https://seed.bytedance.com/zh/blog/seedrealtime-音视频全双工大模型发布-走向全模态自然交互",
+      "source_type": "official_company_site",
+      "published_at": null,
+      "first_seen_at": "2026-12-19T11:46:24Z",
+      "review_status": "unreviewed",
+      "evidence_level": "first_party_site_link"
+    },
     {
       "id": "eb174ab68990c2d81a7808b6",
       "publisher_id": "tencent-hunyuan",
@@ -774,6 +834,6 @@
       "evidence_level": "first_party_site_link"
     }
   ],
-  "last_attempt_at": "2026-12-11T17:55:10Z",
-  "last_ingested_at": "2026-12-11T17:55:10Z"
+  "last_attempt_at": "2026-12-19T11:46:24Z",
+  "last_ingested_at": "2026-12-19T11:46:24Z"
 }
