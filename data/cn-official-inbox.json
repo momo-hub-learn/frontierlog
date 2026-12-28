@@ -3,44 +3,80 @@
   "note": "No-WeChat-scraping evidence queue. Only official-site links and explicitly shared WeChat URLs; never publish as approved facts.",
   "sources": {
     "bytedance-seed/seed-research": {
-      "last_attempt_at": "2026-12-19T11:46:24Z",
-      "last_success_at": "2026-12-19T11:46:24Z",
+      "last_attempt_at": "2026-12-28T16:05:05Z",
+      "last_success_at": "2026-12-28T16:05:05Z",
       "last_error": null,
       "status": "success"
     },
     "tencent-hunyuan/hunyuan-home": {
-      "last_attempt_at": "2026-12-19T11:46:24Z",
+      "last_attempt_at": "2026-12-28T16:05:05Z",
       "status": "failed",
       "last_error": "ValueError: No readable same-publisher article links; cannot claim fresh check"
     },
     "deepseek/deepseek-news": {
-      "last_attempt_at": "2026-12-19T11:46:24Z",
-      "last_success_at": "2026-12-19T11:46:24Z",
+      "last_attempt_at": "2026-12-28T16:05:05Z",
+      "last_success_at": "2026-12-28T16:05:05Z",
       "last_error": null,
       "status": "success"
     },
     "deepseek/deepseek-changelog": {
-      "last_attempt_at": "2026-12-19T11:46:24Z",
-      "last_hash": "6ac80014d1c1ea7973604142ded56daf1477533585623534a352134f489edcdd",
-      "last_success_at": "2026-12-19T11:46:24Z",
+      "last_attempt_at": "2026-12-28T16:05:05Z",
+      "last_hash": "dcbc1471d1ef15c754aa5d4920ab24b093760c6d4110db3cf4d2f1848a5c5cf2",
+      "last_success_at": "2026-12-28T16:05:05Z",
       "last_error": null,
       "status": "success",
-      "changed_unreviewed_at": "2026-12-19T11:46:24Z"
+      "changed_unreviewed_at": "2026-12-28T16:05:05Z"
     },
     "kimi/kimi-developer-docs": {
-      "last_attempt_at": "2026-12-19T11:46:24Z",
-      "last_success_at": "2026-12-19T11:46:24Z",
+      "last_attempt_at": "2026-12-28T16:05:05Z",
+      "last_success_at": "2026-12-28T16:05:05Z",
       "last_error": null,
       "status": "success"
     },
     "tencent-hunyuan/tencent-adp-blog": {
-      "last_attempt_at": "2026-12-19T11:46:24Z",
-      "last_success_at": "2026-12-19T11:46:24Z",
+      "last_attempt_at": "2026-12-28T16:05:05Z",
+      "last_success_at": "2026-12-28T16:05:05Z",
       "last_error": null,
       "status": "success"
     }
   },
   "items": [
+    {
+      "id": "b7271a8e6ed76c40689a8525",
+      "publisher_id": "tencent-hunyuan",
+      "publisher": "腾讯混元",
+      "title": "最佳实践 百度文心智能体平台停服，如何将智能体、插件、工作流与知识库迁至腾讯云 ADP 文心智能体平台将于 2026 年 12 月 31 日 0 点停止运营。本文整理智能体人设、知识库、工作流与插件四类资产的人工备份清单，并给出迁移至腾讯云智能体开发平台 ADP 的六步重建、评测与发布方案。 腾讯云 ADP 团队 2026年12月21日",
+      "source_url": "https://adp.tencent.com/zh/blog/wenxin-agent-shutdown-migration-to-tencent-adp",
+      "source_type": "official_company_site",
+      "published_at": null,
+      "first_seen_at": "2026-12-28T16:05:05Z",
+      "review_status": "unreviewed",
+      "evidence_level": "first_party_site_link"
+    },
+    {
+      "id": "383b94d06ddc9571ae19432a",
+      "publisher_id": "kimi",
+      "publisher": "月之暗面 Kimi",
+      "title": "Kimi K3.2 Flash",
+      "source_url": "https://platform.kimi.com/docs/guide/kimi-k3-2-flash-quickstart.md",
+      "source_type": "official_company_site",
+      "published_at": null,
+      "first_seen_at": "2026-12-28T16:05:05Z",
+      "review_status": "unreviewed",
+      "evidence_level": "first_party_site_link"
+    },
+    {
+      "id": "253fe0142021a0d11bb5ca4a",
+      "publisher_id": "tencent-hunyuan",
+      "publisher": "腾讯混元",
+      "title": "最佳实践 腾讯云 ADP 网站与服务上手教程：5 步搭一个企业官网并上线 不用买服务器和配域名，在腾讯云 ADP 智能工作台 5 步搭出企业官网并上线改版，附可选进阶用法：一键增加带后台密码的咨询收集表单，以及用 ADP Chat Client 接入右下角智能体悬浮球。 腾讯云 ADP 团队 2026年12月21日",
+      "source_url": "https://adp.tencent.com/zh/blog/adp-sites-company-website-tutorial",
+      "source_type": "official_company_site",
+      "published_at": null,
+      "first_seen_at": "2026-12-28T16:05:05Z",
+      "review_status": "unreviewed",
+      "evidence_level": "first_party_site_link"
+    },
     {
       "id": "f422909dc9f31315673375f0",
       "publisher_id": "tencent-hunyuan",
@@ -834,6 +870,6 @@
       "evidence_level": "first_party_site_link"
     }
   ],
-  "last_attempt_at": "2026-12-19T11:46:24Z",
-  "last_ingested_at": "2026-12-19T11:46:24Z"
+  "last_attempt_at": "2026-12-28T16:05:05Z",
+  "last_ingested_at": "2026-12-28T16:05:05Z"
 }
